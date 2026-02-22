@@ -1,0 +1,19 @@
+[project]
+name = "coffee-demand-forecast"
+version = "1.0.0"
+description = "Daily specialty-coffee demand forecast — Prophet + FastAPI + SPA"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "jose salinas", email = "2020jose.salina@gmail.com"}]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

@@ -1,0 +1,10 @@
+{
+  "mape": 0.0468,
+  "rmse": 30.7,
+  "mae": 22.68,
+  "r2": 0.8627,
+  "cv_mape": 0.047,
+  "quality_gate_passed": true,
+  "train_days": 912,
+  "holdout_days": 184
+}
